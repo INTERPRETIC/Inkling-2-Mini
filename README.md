@@ -28,7 +28,7 @@ The official vLLM image for Inkling 2 Mini targets Hopper. [inkling-2-mini-amper
 ## Quick start
 
 ```bash
-# llama.cpp (commit 29b52d3 or later)
+# llama.cpp (a recent build with Inkling 2 Mini support)
 llama-server -m Inkling-2-Mini-Q4_K_M.gguf \
   --mmproj mmproj-Inkling-2-Mini-F16.gguf -ngl 999 -c 32768 --jinja
 
